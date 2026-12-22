@@ -1,4 +1,4 @@
-import speedtest
+from speedtest import speedtest
 import csv
 import time
 import datetime
@@ -49,6 +49,7 @@ def write_list(data_to_write):
 def speedtest_core():
     write_list(speed_tst())
     
-while True:
-    speedtest_core()
-    time.sleep(60) # make speedtest every x secs
+if __name__ == "__main__":
+    while True:
+        speedtest_core()
+        time.sleep(60) # make speedtest every x secs
